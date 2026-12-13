@@ -10,3 +10,5 @@ reports/
 !.env.example
 *.pem
 *.key
+
+docs/dashboard.png
